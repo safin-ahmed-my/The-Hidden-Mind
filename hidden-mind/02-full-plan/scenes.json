@@ -1,0 +1,194 @@
+[
+ {
+  "id": "talk",
+  "start": 0,
+  "refs": "SK",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: golden hour in a cosy cafe, the man in the mustard yellow shirt from image 1 (Safin) excitedly points at an open red notebook on the table, the man in the dark teal jacket from image 2 (Kabir) beside him leans in with a sly half smile"
+ },
+ {
+  "id": "shock",
+  "start": 1,
+  "refs": "SK",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: sunny street with office buildings, the man in the mustard yellow shirt from image 1 (Safin) frozen in shock with open mouth in the foreground, behind him a plain bright blue van with no logo and the man in the dark teal jacket from image 2 (Kabir) smiling proudly next to it"
+ },
+ {
+  "id": "repair",
+  "start": 5,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: inside a small phone repair shop, the man in the mustard yellow shirt from image 1 (Safin) looks tired while repairing an opened phone at a workbench, behind him an older boss with grey moustache and purple shirt happily counts money"
+ },
+ {
+  "id": "night",
+  "start": 8,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: night, small bedroom with moon in the window and warm desk lamp, the man in the mustard yellow shirt from image 1 (Safin) writes in a red notebook at a wooden desk with a hopeful smile"
+ },
+ {
+  "id": "dream",
+  "start": 10,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: dreamy golden glow, the man in the mustard yellow shirt from image 1 (Safin) hands a repaired phone to a smiling grandmother at her front door, a plain orange van with no logo parked behind"
+ },
+ {
+  "id": "plan",
+  "start": 14,
+  "refs": "",
+  "prompt": "Polished colorful 2D cartoon illustration, clean outlines, vibrant rich colors, detailed, cinematic lighting. No text, no letters, no logos. Scene: close view from above of an open red notebook on a wooden desk with simple pencil sketches of a van, a phone and a small street map, tea cup, pencil and phone parts around it, warm lamp light"
+ },
+ {
+  "id": "excited",
+  "start": 19,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: lively evening market street with lanterns, the man in the mustard yellow shirt from image 1 (Safin) walks with a huge excited grin hugging a closed red notebook to his chest"
+ },
+ {
+  "id": "teashop",
+  "start": 21,
+  "refs": "SK",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: evening roadside tea shop with hanging lights, the man in the mustard yellow shirt from image 1 (Safin) sits smiling with a closed red notebook on the table, the man in the dark teal jacket from image 2 (Kabir) sits opposite holding a glass of tea and raises one eyebrow with curiosity"
+ },
+ {
+  "id": "sly",
+  "start": 27,
+  "refs": "SK",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: evening tea shop, dramatic light, the man in the dark teal jacket from image 2 (Kabir) studies an open red notebook with narrowed calculating eyes and a sly smile, chin on his hand, the man in the mustard yellow shirt from image 1 (Safin) talks happily in the background without noticing"
+ },
+ {
+  "id": "praise",
+  "start": 33,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: sunny neighbourhood street, cheerful South Asian neighbours and coworkers in colorful clothes clap around the man in the mustard yellow shirt from image 1 (Safin), who stands proudly in the middle holding a red notebook"
+ },
+ {
+  "id": "crown",
+  "start": 39,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: the man in the mustard yellow shirt from image 1 (Safin) relaxes on a sofa at home with eyes closed and a blissful smile, a big glowing dream cloud above him shows him wearing a golden crown with confetti"
+ },
+ {
+  "id": "empty",
+  "start": 41,
+  "refs": "",
+  "prompt": "Polished colorful 2D cartoon illustration, clean outlines, vibrant rich colors, detailed, cinematic lighting. No text, no letters, no logos. Scene: a quiet empty city street at grey dawn, an old closed red notebook lies alone on a bench, fallen leaves, an empty parking space, melancholic mood"
+ },
+ {
+  "id": "van",
+  "start": 45,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: bright morning, seen from behind the man in the mustard yellow shirt from image 1 (Safin) standing on the pavement with a shoulder bag, across the road a shiny plain bright blue van with no logo is parked outside glass office buildings"
+ },
+ {
+  "id": "handshake",
+  "start": 48,
+  "refs": "SK",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: outside glass offices next to a plain bright blue van with no logo, the man in the dark teal jacket from image 2 (Kabir) laughs and shakes hands with a businesswoman holding a phone, far behind them the man in the mustard yellow shirt from image 1 (Safin) watches sadly"
+ },
+ {
+  "id": "confront",
+  "start": 50,
+  "refs": "SK",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: on the street, the man in the dark teal jacket from image 2 (Kabir) with crossed arms and a proud smirk faces the man in the mustard yellow shirt from image 1 (Safin), who looks down hurt and heartbroken, long shadows, blue van behind"
+ },
+ {
+  "id": "rain",
+  "start": 53,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: dark room at home at night, heavy rain on the window, the man in the mustard yellow shirt from image 1 (Safin) sits on the floor against the bed with his head in his hands, sad blue light"
+ },
+ {
+  "id": "newbook",
+  "start": 56,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: night, warm lamp, the man in the mustard yellow shirt from image 1 (Safin) sits at a desk with a calm determined face, writing in a brand new green notebook, an old red notebook lies closed in an open drawer"
+ },
+ {
+  "id": "quiet",
+  "start": 58,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: daytime street, two curious neighbours lean in and ask questions, the man in the mustard yellow shirt from image 1 (Safin) answers with a small calm mysterious smile, a green notebook hidden under his arm"
+ },
+ {
+  "id": "ignore",
+  "start": 61,
+  "refs": "K",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: inside a messy blue van, the man in the dark teal jacket from image 1 (Kabir) lazily leans back and turns away from a loudly ringing phone, outside the window an angry customer waves a broken phone"
+ },
+ {
+  "id": "promise",
+  "start": 65,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: bright office reception, the man in the mustard yellow shirt from image 1 (Safin) with a shoulder tool bag puts one hand on his heart and gives a sincere smile to a pleased office receptionist, a repaired phone on the counter"
+ },
+ {
+  "id": "bicycle",
+  "start": 68,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: early morning city street with golden light, the man in the mustard yellow shirt from image 1 (Safin) rides an old bicycle with a tool bag on his back, confident smile"
+ },
+ {
+  "id": "growth",
+  "start": 71,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: busy bright workshop, the man in the mustard yellow shirt from image 1 (Safin) leads a small happy team of three technicians repairing many phones, shelves with neat boxes"
+ },
+ {
+  "id": "year",
+  "start": 73,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: sunny street in front of a beautiful new small repair shop with a plain sign without letters, surprised friends stare with open mouths at the man in the mustard yellow shirt from image 1 (Safin), who smiles humbly with hands in his pockets"
+ },
+ {
+  "id": "mind",
+  "start": 76,
+  "refs": "",
+  "prompt": "Polished colorful 2D cartoon illustration, clean outlines, vibrant rich colors, detailed, cinematic lighting. No text, no letters, no logos. Scene: side silhouette of a human head filled with glowing cyan and gold neural lines and stars, deep dark blue background, mysterious and beautiful"
+ },
+ {
+  "id": "early",
+  "start": 78,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: funny scene, the man in the mustard yellow shirt from image 1 (Safin) celebrates with a golden trophy and confetti while still standing at the start line of a running track, other runners are already running ahead"
+ },
+ {
+  "id": "care",
+  "start": 83,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: park bench at sunset, a kind friend in a green sweater puts a hand on the shoulder of the man in the mustard yellow shirt from image 1 (Safin) and listens warmly"
+ },
+ {
+  "id": "collect",
+  "start": 87,
+  "refs": "SK",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: the man in the dark teal jacket from image 2 (Kabir) holds a big magnifying glass over a red notebook in the hands of the man in the mustard yellow shirt from image 1 (Safin) and secretly writes notes behind his back, playful suspicious mood, purple background light"
+ },
+ {
+  "id": "roots",
+  "start": 92,
+  "refs": "",
+  "prompt": "Polished colorful 2D cartoon illustration, clean outlines, vibrant rich colors, detailed, cinematic lighting. No text, no letters, no logos. Scene: a strong green tree with deep glowing golden roots under the ground on the left, a cut plastic plant without roots falling over in a pot on the right, cross section of the earth, symbolic"
+ },
+ {
+  "id": "mentor",
+  "start": 97,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: cosy courtyard, a wise elderly South Asian man with white beard and glasses gives honest advice to the man in the mustard yellow shirt from image 1 (Safin), who listens carefully, two cups of tea"
+ },
+ {
+  "id": "map",
+  "start": 102,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: the man in the mustard yellow shirt from image 1 (Safin) calmly folds a large map and keeps it close to his chest with a wise gentle smile, a smiling crowd in the soft background, evening light"
+ },
+ {
+  "id": "peace",
+  "start": 105,
+  "refs": "SK",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: evening tea shop, the man in the mustard yellow shirt from image 1 (Safin) sits peacefully with a cup of tea and gives a small forgiving nod to the man in the dark teal jacket from image 2 (Kabir), who walks past outside looking down"
+ },
+ {
+  "id": "ask",
+  "start": 109,
+  "refs": "S",
+  "prompt": "Polished colorful 2D cartoon illustration in the exact same art style and character design as the reference images, clean outlines, big expressive eyes, vibrant rich colors, detailed background, cinematic lighting. Clear faces. No text, no letters, no logos. Scene: quiet evening street with warm lights, the man in the mustard yellow shirt from image 1 (Safin) looks directly at the viewer with a kind open smile and one hand reaching out as if asking a question"
+ }
+]
