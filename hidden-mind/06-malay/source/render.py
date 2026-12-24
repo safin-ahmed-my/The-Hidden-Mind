@@ -18,7 +18,7 @@ def frame(k,t,n,v,P):
     B=[a[0] for a in E]+[end]
     if t>=end: endc(k,t-end,v)
     else:
-        e=max(0,bisect.bisect_right(B,t)-1); u=max(0,t-B[e]); k.D=B[e+1]-B[e]; z=1+.05*(1-ez(u,0,.35))+.012*u; k.c.save(); k.c.translate(W/2,H*.46); k.c.scale(z,z); k.c.translate(-W/2,-H*.46); E[e][1](k,u); k.c.restore(); end_strip(k)
+        e=max(0,bisect.bisect_right(B,t)-1); u=max(0,t-B[e]); k.D=B[e+1]-B[e]; z=1+.05*(1-ez(u,0,.35))+min(.03,.012*u); k.c.save(); k.c.translate(W/2,H*.46); k.c.scale(z,z); k.c.translate(-W/2,-H*.46); E[e][1](k,u); k.c.restore(); end_strip(k)
         for g,nx in zip(G,G[1:]+[None]):
             if g[0][1]-.05<=t<min(g[-1][2]+.35,nx[0][1]-.05 if nx else 1e9): capn(k,[w[0] for w in g],max([j for j,w in enumerate(g) if w[1]<=t+.03] or [0])); break
     tagm(k)

@@ -1,0 +1,3 @@
+from wide import *
+O=['my05','my07','my10','my01','my06','my04','my08']
+make('W_7perkara',[seg_title('wA_in',[('7 PERKARA TENTANG HIDUP',WH),('DI MALAYSIA',G),('YANG RAMAI TAK SEDAR','#FF3B3B')],[('zul',240,'up'),('mak',610,'point'),('sofea',1310,'none'),('aiman',1680,'up')],'biru')]+[seg_story(v,i+1,7) for i,v in enumerate(O)]+[seg_title('wA_out',[('YANG MANA PALING KENA?',WH),('TULIS NOMBOR DI KOMEN',G)],[('hana',300,'wave'),('zul',640,'up'),('sofea',1290,'up'),('ayah',1640,'wave')],'ungu',lambda k,t:stk9(k,lambda s:(s.rr(630,520,660,130,65,'#FF3B3B'),s.text(960,584,'LANGGAN',76,WH,'Arch')),boing(t,2.6)*(1+.03*math.sin(t*9)),960,585))])
