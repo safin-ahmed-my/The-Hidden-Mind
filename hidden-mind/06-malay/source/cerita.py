@@ -12,7 +12,8 @@ def fon(k,x,y,z,fn,rot=0,glow=1):
     stk(k,f,1,x,y)
 def bankhd(s,c='#1B4FA8'): s.rr(-226,-416,452,150,46,c); s.rr(-226,-320,452,54,1,c); s.rr(-60,-404,120,20,10,INK); s.text(0,-322,'BANK SAYA',42,WH,'Arch')
 def key(k,x,y,t,q,col=G,z=1): stk(k,lambda s:(s.rr(x-120*z,y-140*z,240*z,280*z,50*z,col),s.rr(x-120*z,y+92*z,240*z,48*z,30*z,'#000000',.14),s.text(x,y-4,t,230*z,INK,'Anton')),q,x,y) if q>.02 else 0
-def big_(k,t,tx,at,y,sz=200,col=G,rot=-.04): strip(k,k.W/2,y,tx,sz,boing(t,at),col,INK if col in(G,WH,CREAM) else WH,rot)
+def big_(k,t,tx,at,y,sz=200,col=G,rot=-.04):
+    W=ext.font('Anton',sz).getlength(tx)+sz*.55; sz=min(sz,sz*k.W*.9/W); strip(k,k.W/2,y,tx,sz,boing(t,at),col,INK if col in(G,WH,CREAM) else WH,rot)
 def end_strip(k): k.rr(0,k.H-90,k.W,90,1,'#8E1C3D'); songket(k,k.H-96,74,'#8E1C3D',G)
 def think(k,x,y,fn,q,z=1):
     if q<=.02: return

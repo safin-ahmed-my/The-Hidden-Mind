@@ -1,5 +1,5 @@
 import sys,json,subprocess,os,bisect
-from cerita import *
+from cerita2 import *
 W,H=1080,1920; TAIL=2.6; LEAD=.12
 def plan(v):
     X=json.load(open(f'tl_{v}.json')); E=[(LEAD+(X['sent'][j]['s']-.06 if n else 0),f) for n,(j,f) in enumerate(SC[v])]; G=[];g=[]

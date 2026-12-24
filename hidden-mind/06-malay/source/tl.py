@@ -9,6 +9,10 @@ T1['my03'][1:2]=[('my03_1x',"Hari-hari, dia yang peluk dulu. Dia yang cakap saya
 T1['my03'][4:5]=[('my03_3x',"Mungkin isteri ada sebab. Mungkin dia malu, penat, atau tak pernah tahu. Jadi jangan teka."),('my03_3y',"Cakap baik-baik. Yang penting, dua-dua selesa.")]
 T1['my04'][4]=('my04_4x',"Tempat mana awak nak pergi dulu? Tulis satu, dua, atau tiga, di ruangan komen.")
 SR=24000
+from scripts_b import S as SB
+for v,l in SB.items(): T1[v]=[(f'{v}_{i}',t) for i,t in enumerate(l)]
+for i in (0,2,4): T1['my06'][i]=(f'my06_{i}x',T1['my06'][i][1])
+T1['wA_in']=[('wA_in','Tujuh perkara tentang hidup di Malaysia, yang ramai orang tak sedar. Jom, kita mula.')]; T1['wA_out']=[('wA_out','Yang mana paling kena dengan awak? Tulis nombornya di ruangan komen. Dan jangan lupa langgan.')]
 CUTS={'my02_2y':3.28,'my03_1x':3.82,'my04_4x':5.0}
 def rd(f): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'../r/{f}.wav','-af','highpass=f=70','-f','s16le','-ac','1','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.int16)[:int(CUTS.get(f,99)*SR)]/32768.
 def trim(a,th=-33):
@@ -54,5 +58,9 @@ def build(v,gap=.30):
     for f,tx in T1[v]:
         a,cut=trim(rd(f)); w,s,miss,r=align(a,tx); print(f'{f}: {len(a)/SR:.2f}s cut {cut:.2f} sent {len(s)} missing {miss} rate {r[0]:.0f}-{r[1]:.0f}')
         W+=[dict(w=x,s=round(p+t,3),e=round(q+t,3)) for x,p,q in w]; Z+=[dict(s=round(p+t,3),e=round(q+t,3),t=x) for p,q,x in s]; out+=[a,np.zeros(int(gap*SR))]; t+=len(a)/SR+gap
+    i=0
+    while i+3<len(W):
+        if [w['w'].strip(',.') for w in W[i:i+4]]==['P','I','D','M']: W[i:i+4]=[dict(w='PIDM'+W[i+3]['w'][1:],s=W[i]['s'],e=W[i+3]['e'])]
+        i+=1
     A=np.concatenate(out[:-1]); wf.write(f'V_{v}.wav',SR,(np.clip(A,-1,1)*32767).astype(np.int16)); json.dump(dict(d=len(A)/SR,words=W,sent=Z),open(f'tl_{v}.json','w')); print(v,round(len(A)/SR,1),'s',len(Z),'sentences')
 if __name__=='__main__': [build(v) for v in sys.argv[1:]]
