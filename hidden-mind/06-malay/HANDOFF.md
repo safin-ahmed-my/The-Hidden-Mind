@@ -20,3 +20,9 @@ Folder `source-gaya/`. No logos, faces or pictures from the templates are used.
 `contoh.py` = sample (`st <n> <times>` stills, `clip <n>`, `join`), `bunyi.py` = interface sounds, `neo.py` = shared kit.
 Rule: never the same style twice in a row; the paper-sticker style (`pop.py`) stays as the seventh.
 Check `k.c.status()==0` every frame: a zero scale stops all later drawing (guarded in cairoffi_shim.py).
+
+## Production in the six styles (from 26 Dec)
+- `source-gaya/hari.py` = engine (cover in the first 2 frames, captions, end question, sounds). `hari1.py` (my11-my15) and `hari2.py` (my16-my20) = scenes. New day: write `scripts_d.py` (voices with `runc.py`, about 45 s a clip), `tl.py`, then `hari3.py`; `sh` = preview, `r` = render (two at a time, about 100 s each).
+- `lebar.py` + `gabung.py` + `lthumb.py` + `plan3.py` = 16:9 long video: scenes are redrawn without captions on the left, big captions on the right, ten titles at the end. `L_*.wav`/`L_*.mp4` parts are joined.
+- YouTube: the owner wants uploads one hour apart. Zapier takes a few uploads, then it throttles; the rest go up as small copies (3.8 MB limit, `enc2.sh` idea: SVT-AV1) through YouTube Studio in his Chrome, then title/tags/publishAt with a videos.update PUT.
+- State 25 Dec 20:30: my11-my20 on YouTube (private, publish Sat 26 Dec 06 07 10 11 14 16 17 18 19 20 MYT), Buffer Facebook/TikTok at the same hours (my14 at 12), part of them still drafts until places free up.

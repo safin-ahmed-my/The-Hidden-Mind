@@ -1,0 +1,8 @@
+import json,subprocess
+from lebar import O
+P='/home/claude/the-hidden-mind/hidden-mind/06-malay/youtube_plan.json'; NM=dict(my13='3 ayat penipu dalam telefon',my12='"Dah makan?" sebenarnya maksudnya lain',my18='Mak asyik tanya "bila balik?"',my15='Perangkap ansuran RM40 sebulan',my16='Orang yang selalu cakap "tak apa"',my11='Pokok yang menyala setiap malam di Kuala Selangor',my14='Isteri taip panjang, suami balas "K"',my19='Kad kahwin palsu dalam telefon',my17='Bekas jiran, jangan pulang kosong',my20='Siapa patut minta maaf dulu?')
+d=lambda f: float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
+t=0; L=[]
+for i,v in enumerate(O): L.append(f'{int(t)//60}:{int(t)%60:02d} {i+1}. {NM[v]}'); t+=d(f'L_{v}.wav')
+de='Sepuluh kisah pendek tentang hidup kita di Malaysia: mak, suami isteri, jiran, duit dan scam.\n\n'+'\n'.join(L)+'\n\nYang mana paling kena dengan awak? Tulis nombor di komen.\n☎️ Kena scam? Telefon 997, Pusat Respons Scam Kebangsaan (24 jam)\n\n#Malaysia #keluarga #suamiisteri #scam #TheHiddenMind'
+J=[x for x in json.load(open(P)) if x['id']!='joined-10-kisah']; J.append(dict(id='joined-10-kisah',file='joined-10-kisah.mp4',url='https://raw.githubusercontent.com/safin-ahmed-my/The-Hidden-Mind/malay-01/hidden-mind/06-malay/joined-10-kisah.mp4',thumbnail='joined-10-kisah.jpg',title='10 Kisah Malaysia Yang Buat Anda Sentap: Mak, Suami Isteri, Duit & Scam 🇲🇾',description=de,tags='the hidden mind,malaysia,kisah malaysia,mak,suami isteri,scam,jiran,ansuran',category='27 Education',language='ms',madeForKids=False)); json.dump(J,open(P,'w'),ensure_ascii=False,indent=1); print(de)

@@ -1,0 +1,2 @@
+cd /home/claude/work/yt; M=/home/claude/the-hidden-mind/hidden-mind/06-malay
+for i in 20 19 18 17 16 15 14 13 12 11; do S=$M/my$i.mp4; o=my$i.mp4; [ -s $o ] && continue; if [ $(stat -c %s $S) -le 3790000 ]; then cp $S $o; else D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $S); VB=$(python3 -c "print(int((3.62e6*8/$D-112000)/1000))"); ffmpeg -v error -y -i $S -c:v libsvtav1 -preset 7 -b:v ${VB}k -svtav1-params "rc=1:tune=0" -g 150 -pix_fmt yuv420p -c:a aac -b:a 112k -movflags +faststart t_$o </dev/null && mv t_$o $o; fi; ls -l $o; done; echo ALL
