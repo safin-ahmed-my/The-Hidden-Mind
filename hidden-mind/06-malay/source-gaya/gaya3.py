@@ -55,8 +55,9 @@ def w_scale(k,x,y,u,tip=.5):
         px,py=sx*320*math.cos(r),-180+sx*-320*math.sin(r)*1; k.line([(px,py),(px-80,py+150)],'#AEB5CB',5); k.line([(px,py),(px+80,py+150)],'#AEB5CB',5); k.ell(px,py+152,122,26,'#C9CEDD'); q=1.0+(.18*r/.2 if sx<0 else 0); w=214*q; soft(k,px-w/2,py+152-104*q,w,104*q,34,mix(c,WH,.22),c,sa=.12); txt(k,px,py+152-52*q,l,48*q,WH,'D9')
     k.end()
 # ===== 6 GELOMBANG =====
-def env(v):
-    sr,a=wf.read(f'../my/V_{v}.wav'); a=a.astype(np.float32)/32768; h=sr//30; e=np.array([np.sqrt((a[i*h:(i+1)*h]**2).mean()) for i in range(len(a)//h)]); e=np.clip(e/np.percentile(e,95),0,1.2); o=np.zeros_like(e); x=0
+EVD='../my/'
+def env(v):  # loudness of the voice, 30 values a second
+    sr,a=wf.read(f'{EVD}V_{v}.wav'); a=a.astype(np.float32)/32768; h=sr//30; e=np.array([np.sqrt((a[i*h:(i+1)*h]**2).mean()) for i in range(len(a)//h)]); e=np.clip(e/np.percentile(e,95),0,1.2); o=np.zeros_like(e); x=0
     for i,q in enumerate(e): x=max(q,x*.80) if q<x else x+(q-x)*.65; o[i]=x
     return o
 _i=np.arange(900)+.5; _ph=np.arccos(1-2*_i/900); _th=np.pi*(1+5**.5)*_i; PT=np.stack([np.cos(_th)*np.sin(_ph),np.cos(_ph),np.sin(_th)*np.sin(_ph)],1)
