@@ -13,13 +13,14 @@ from scripts_b import S as SB
 from scripts_c import S as SCC
 from scripts_d import S as SDD
 from scripts_e import S as SEE
-SB={**SB,**SCC,**SDD,**SEE}
+from scripts_f import S as SFF
+SB={**SB,**SCC,**SDD,**SEE,**SFF}
 for v,l in SB.items(): T1[v]=[(f'{v}_{i}',t) for i,t in enumerate(l)]
 from scripts_en import S as SEN
 for v,(x,l) in SEN.items(): T1[v]=[(f"{v}_{i}",t) for i,t in enumerate(l)]
 for i in (0,2,4): T1['my06'][i]=(f'my06_{i}x',T1['my06'][i][1])
 T1['wA_in']=[('wA_in','Tujuh perkara tentang hidup di Malaysia, yang ramai orang tak sedar. Jom, kita mula.')]; T1['wA_out']=[('wA_out','Yang mana paling kena dengan awak? Tulis nombornya di ruangan komen. Dan jangan lupa langgan.')]
-CUTS={'my25_4':2.75,'my16_1':5.3,'my16_2':7.5,'my10_2':7.45,'my02_2y':3.28,'my03_1x':3.82,'my04_4x':5.0}
+CUTS={'my27_5':4.85,'my25_4':2.75,'my16_1':5.3,'my16_2':7.5,'my10_2':7.45,'my02_2y':3.28,'my03_1x':3.82,'my04_4x':5.0}
 def rd(f): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'../r/{f}.wav','-af','highpass=f=70','-f','s16le','-ac','1','-ar',str(SR),'-'],capture_output=True,check=True).stdout,np.int16)[:int(CUTS.get(f,99)*SR)]/32768.
 def trim(a,th=-33):
     h=240; e=np.array([np.sqrt((a[j:j+h]**2).mean()) for j in range(0,len(a)-h,h)]); e=np.convolve(e,np.ones(5)/5,'same'); pk=np.percentile(e,95); on=np.where(e>pk*10**((th+16)/20))[0]
