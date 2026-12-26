@@ -30,7 +30,7 @@ def side(k,t,D,i,st,N):
     for j in range(N): k.circ(W/2+(j-(N-1)/2)*46,930,14 if j==i else 9,f['acc'] if j<=i and st!='putih' else '#FF4B1F' if j<=i else fg,1 if j<=i else .28)
     k.end()
 def one(i,v,go=None):
-    D=Vd(v); st=VID[v]['st']; g=GL(); k=S(W,H); k.D=2; K=S(WW,HH); K.D=2; n1=int((D.end+.40)*30); T=[int(D.end*30*x) for x in go] if go else range(2,n1); I=[]; dk=1 if st=='putih' else .62; P=None if go else subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgra','-s',f'{WW}x{HH}','-r','30','-i','-','-c:v','libx264','-preset','veryfast','-crf','20','-threads','1','-g','60','-pix_fmt','yuv420p',f'L_{v}.tmp.mp4'],stdin=subprocess.PIPE); b0=None
+    D=Vd(v); st=VID[v]['st']; g=GL(); k=S(W,H); k.D=2; K=S(WW,HH); K.D=2; n1=int((D.end+.40)*30); T=[int(D.end*30*x) for x in go] if go else range(2,n1); I=[]; dk=1 if st=='putih' else .62; P=None if go else subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgra','-s',f'{WW}x{HH}','-r','30','-i','-','-c:v','libx264','-preset','veryfast','-crf','18','-threads','1','-g','60','-pix_fmt','yuv420p',f'L_{v}.tmp.mp4'],stdin=subprocess.PIPE); b0=None
     for n in T:
         t=min(n/30,D.end-.01); random.seed(n); k.t=t; k.g_=g; k.c.save(); VID[v]['fn'](k,g,t,D); k.c.restore(); k.sf.flush(); K.sf.flush(); arr(K)[:]=comp(arr(k),dk); K.t=t; K.c.save(); side(K,t,D,i,st,len(O)); K.lay(CX-222,853); tagn(K) if st!='putih' else tagn(K,WH,'#14161F','#FFD60A',.92); K.end()
         z=max(1-(n-2)/7,(n-n1+8)/7 if n>n1-8 else 0,0)
@@ -41,7 +41,7 @@ def one(i,v,go=None):
     if go: return I
     P.stdin.close(); assert P.wait()==0; os.rename(f'L_{v}.tmp.mp4',f'L_{v}.mp4'); d=(n1-2)/30; subprocess.check_call(['ffmpeg','-v','error','-y','-ss',str(2/30),'-t',str(d),'-i',f'A_{v}.wav','-af',f'afade=t=out:st={d-.3}:d=0.3',f'L_{v}.wav']); print(v,'ok',flush=True)
 def outro(go=0):
-    c=dict(q=['YANG MANA','PALING KENA?']); g=GL(); k=S(W,H); k.D=2; K=S(WW,HH); K.D=2; tot=5.; P=None if go else subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgra','-s',f'{WW}x{HH}','-r','30','-i','-','-c:v','libx264','-preset','veryfast','-crf','20','-threads','1','-g','60','-pix_fmt','yuv420p','L_akhir.mp4'],stdin=subprocess.PIPE)
+    c=dict(q=['YANG MANA','PALING KENA?']); g=GL(); k=S(W,H); k.D=2; K=S(WW,HH); K.D=2; tot=5.; P=None if go else subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgra','-s',f'{WW}x{HH}','-r','30','-i','-','-c:v','libx264','-preset','veryfast','-crf','18','-threads','1','-g','60','-pix_fmt','yuv420p','L_akhir.mp4'],stdin=subprocess.PIPE)
     for n in ([120] if go else range(150)):
         t=n/30; k.t=t; k.g_=g; k.c.save(); endcard(k,g,t,c,'neon',t); k.c.restore(); k.sf.flush(); K.sf.flush(); arr(K)[:]=comp(arr(k),.7); K.t=t; K.c.save()
         for i,v in enumerate(O):

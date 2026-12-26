@@ -26,3 +26,6 @@ Check `k.c.status()==0` every frame: a zero scale stops all later drawing (guard
 - `lebar.py` + `gabung.py` + `lthumb.py` + `plan3.py` = 16:9 long video: scenes are redrawn without captions on the left, big captions on the right, ten titles at the end. `L_*.wav`/`L_*.mp4` parts are joined.
 - YouTube: the owner wants uploads one hour apart. Zapier takes a few uploads, then it throttles; the rest go up as small copies (3.8 MB limit, `enc2.sh` idea: SVT-AV1) through YouTube Studio in his Chrome, then title/tags/publishAt with a videos.update PUT.
 - State 25 Dec 20:30: my11-my20 on YouTube (private, publish Sat 26 Dec 06 07 10 11 14 16 17 18 19 20 MYT), Buffer Facebook/TikTok at the same hours (my14 at 12), part of them still drafts until places free up.
+
+## Last step for every video (Safin's skill "video-final-metadata", 26 Dec)
+Render at crf 18, then `source-gaya/finalize.sh in.mp4 out.mp4 "title" msa|eng` (stream copy). Author and copyright are The Hidden Mind here, not Shafin Ahmed Malaysia (that is the Bangla page). No fake device tags, and AI labels on the platforms stay as they are.
