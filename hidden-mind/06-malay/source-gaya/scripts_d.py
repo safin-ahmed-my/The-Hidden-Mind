@@ -1,0 +1,22 @@
+# 26 Dec 2026, my21..my24: four extra videos Safin asked for at 12:38
+S={
+'my21':["Tiba-tiba, ada lima ratus ringgit masuk dalam akaun anda.",
+"Lepas itu, orang ini telefon. Maaf, saya tersalah hantar. Tolong pulangkan sekarang.",
+"Jangan terus pindahkan. Itu boleh jadi perangkap.",
+"Jangan guna duit itu. Telefon bank anda, dan biar bank yang uruskan.",
+"Kalau dia paksa dan ugut, letak telefon. Talian scam, sembilan sembilan tujuh."],
+'my22':["Saya nak pergi kedai sekejap. Beli telur saja.",
+"Nampak roti, ambil. Nampak biskut, ambil. Ada promosi sabun, ambil dua.",
+"Sampai di kaunter, jumlahnya tujuh puluh lapan ringgit.",
+"Balik rumah, isteri tanya. Telurnya mana?",
+"Lain kali, tulis senarai dulu. Kalau tak, kedai yang tentukan apa kita beli."],
+'my23':["Suami tanya, nak makan apa? Isteri jawab, ikut awaklah.",
+"Nasi ayam? Tak nak. Burger? Tak nak. Mi goreng? Semalam dah makan.",
+"Habis tu, nak makan apa? Ikut awaklah.",
+"Mungkin, dia dah penat buat keputusan sepanjang hari.",
+"Jadi, jangan tanya soalan besar. Bagi dua pilihan saja. Nasi ayam, atau tomyam?"],
+'my24':["Lima ringgit sehari. Rasa macam tak ada apa-apa.",
+"Tapi seminggu, tiga puluh lima ringgit. Sebulan, seratus lima puluh ringgit.",
+"Setahun, seribu lapan ratus dua puluh lima ringgit.",
+"Bukan tak boleh minum kopi. Cuma, kita kena tahu ke mana duit kita pergi.",
+"Cuba seminggu saja. Setiap kali nak beli, tunggu sepuluh minit. Kalau masih nak, belilah."]}

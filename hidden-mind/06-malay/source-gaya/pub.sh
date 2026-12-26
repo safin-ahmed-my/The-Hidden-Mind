@@ -1,0 +1,2 @@
+# pub.sh my21 "Title" -> final metadata, repo copy, push
+R=/home/claude/the-hidden-mind/hidden-mind/06-malay; cd /home/claude/work/neo; ./finalize.sh OUT_$1.mp4 $R/$1.mp4 "$2" msa; ffmpeg -hide_banner -i $R/$1.mp4 -vf blackdetect=d=0.25:pix_th=0.03:pic_th=0.995 -af silencedetect=n=-45dB:d=1.2,ebur128 -f null - 2>&1 | grep -E "black_start|silence_start|I: " | tail -3; strings -n 6 $R/$1.mp4 | grep -ciE "lavf|lavc|x264"; cd $R; git add -A . ; git commit -qm "$1"; git push 2>&1 | tail -1; ls -l $1.mp4
