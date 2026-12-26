@@ -30,3 +30,4 @@ Check `k.c.status()==0` every frame: a zero scale stops all later drawing (guard
 ## Last step for every video (Safin's skill "video-final-metadata", 26 Dec)
 Render at crf 18, then `source-gaya/finalize.sh in.mp4 out.mp4 "title" msa|eng` (stream copy). Author and copyright are The Hidden Mind here, not Shafin Ahmed Malaysia (that is the Bangla page). No fake device tags, and AI labels on the platforms stay as they are.
 - 26 Dec: my21-my25 (`hari3.py`) made on request in about 30 minutes; not yet on YouTube except my25 (Buffer, Sat 22:15): my21-my24. TikTok through Buffer: at most 15 posts a day, drafts of that day count too. The joined 16:9 video moved to Sun 22:30.
+- English versions en21-en25 (26 Dec): `scripts_en.py` + `runen.py` (free Kokoro voice, called straight from the shell, 3 s a clip), `hari4.py` scenes, each in another style than the Malay one, 33-41 s because the owner found 25 s short.

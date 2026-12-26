@@ -15,6 +15,8 @@ from scripts_d import S as SDD
 from scripts_e import S as SEE
 SB={**SB,**SCC,**SDD,**SEE}
 for v,l in SB.items(): T1[v]=[(f'{v}_{i}',t) for i,t in enumerate(l)]
+from scripts_en import S as SEN
+for v,(x,l) in SEN.items(): T1[v]=[(f"{v}_{i}",t) for i,t in enumerate(l)]
 for i in (0,2,4): T1['my06'][i]=(f'my06_{i}x',T1['my06'][i][1])
 T1['wA_in']=[('wA_in','Tujuh perkara tentang hidup di Malaysia, yang ramai orang tak sedar. Jom, kita mula.')]; T1['wA_out']=[('wA_out','Yang mana paling kena dengan awak? Tulis nombornya di ruangan komen. Dan jangan lupa langgan.')]
 CUTS={'my25_4':2.75,'my16_1':5.3,'my16_2':7.5,'my10_2':7.45,'my02_2y':3.28,'my03_1x':3.82,'my04_4x':5.0}
