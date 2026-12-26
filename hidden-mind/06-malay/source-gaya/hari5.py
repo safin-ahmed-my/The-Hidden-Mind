@@ -115,13 +115,13 @@ def my28(k,g,t,D):
         else:
             q=t-z; on=io(t,z+.35,.25); s=spr(q,0,.5); k.lay(W/2,760,s); k.rr(-420,-230,840,460,64,'#1B2240'); k.rr(-420,-230,840,460,64); k.st(WH,3,.2); txt(k,-350,-120,'Keluarga Kita',70,WH,'D8','lm'); txt(k,-350,60,'Senyapkan group',64,'#C9CFEA','D6','lm'); k.rr(186,14,180,92,46,mix('#4A5068','#FF3355',on)); k.circ(232+88*on,60,38,WH); k.end(); txt(k,W/2,1090,'tiada bunyi',66,'#FF8FA6','D7',a=on)
     elif b==3:
-        x=D.w('tak')-.1; s2=D.w('sunyi')-.4; GRP('tiada mesej baru'); hh=7+int(min(2,max(0,(t-P[3])/1.2))); k.rr(W/2-150,456,300,76,38,WH,.12); txt(k,W/2,494,f'{hh}:00 pagi',46,'#C9CFEA','D6'); q=spr(u,.1,.5); k.lay(W/2,820,q); k.rr(-330,-240,660,480,50,WH,.04); k.c.set_dash([26,20]); k.rr(-330,-240,660,480,50); k.st('#8C93B0',5,.7); k.c.set_dash([]); txt(k,0,-10,'?',230,'#8C93B0','D8',a=.7) ; k.end(); txt(k,W/2,1160,'tiada gambar bunga',64,'#FF8FA6','D7',a=cl((t-x)/.25)); 
+        x=D.w('tak',1)-.1; s2=D.w('sunyi')-.4; GRP('tiada mesej baru'); hh=7+int(min(2,max(0,(t-P[3])/1.2))); k.rr(W/2-150,456,300,76,38,WH,.12); txt(k,W/2,494,f'{hh}:00 pagi',46,'#C9CFEA','D6'); q=spr(u,.1,.5); k.lay(W/2,820,q); k.rr(-330,-240,660,480,50,WH,.04); k.rr(-330,-240,660,480,50); k.st('#8C93B0',5,.7); txt(k,0,-10,'?',230,'#8C93B0','D8',a=.7) ; k.end(); txt(k,W/2,1160,'tiada gambar bunga',64,'#FF8FA6','D7',a=cl((t-x)/.25)); 
     elif b==4:
         x=D.w('Tapi')-.05
         if t<x:
             s=spr(u,0,.5); sh=7*math.sin(t*40)*math.exp(-u*3); k.lay(W/2+sh,790,s,-.06); shade(k,-210,-370,420,740,60,40,.45); k.rr(-210,-370,420,740,60,'#0B0E1C'); k.rr(-210,-370,420,740,60); k.st('#5A6284',8); k.rr(-184,-330,368,660,34,'#151A30'); [k.line([(20,-60),(p,q_)],'#C9D2F0',6,.85) for p,q_ in((-180,-250),(-60,-330),(140,-320),(182,-120),(180,90),(60,320),(-120,300),(-182,60))]; k.line([(-90,-160),(40,-200),(110,-60),(70,90),(-70,110),(-90,-160)],'#C9D2F0',5,.7); k.end(); ava(k,'ayah',250,1210,110*s,'worry',WH,'#2F8F5B',(1,-1)); pilo(k,660,1210,'telefon rosak',spr(u,D.w('rosak')-P[4]-.1,.45),'#FF7FA2',1,64)
         else:
-            GRP('semua sedang menaip...'); h_msg(k,g,0,480,'mak','Ayah mana?',t-x,-1,80,0,'worry',fc=(1,0)); h_msg(k,g,0,690,'zul','Dah telefon, tak angkat',t-x-.45,1,72,0,'worry',mw=620,fc=(-1,0)); h_msg(k,g,0,900,'sofea','Siapa ada di rumah?',t-x-.95,-1,76,0,'worry',mw=620,fc=(1,0)); h_msg(k,g,0,1110,'zul','Saya balik sekarang!',t-x-1.5,1,76,0,'shock',mw=620)
+            GRP('semua sedang menaip...'); h_msg(k,g,0,480,'mak','Ayah mana?',t-x,-1,80,0,'worry',fc=(1,0)); h_msg(k,g,0,690,'zul','Tak angkat telefon',t-x-.45,1,70,0,'worry',mw=740,fc=(-1,0)); h_msg(k,g,0,900,'sofea','Siapa di rumah?',t-x-.95,-1,76,0,'worry',mw=740,fc=(1,0)); h_msg(k,g,0,1110,'zul','Saya balik sekarang!',t-x-1.5,1,68,0,'shock',mw=760)
     else:
         s1=D.w('Selamat',1)-.1; m=D.w('maksudnya')-.1; h1=D.w('sihat')-.1; i1=D.w('ingat')-.15; e=D.w('Esok')-.05
         if t<m: headl(k,['BARU FAHAM'],560,'chat',130,(),u) if t<s1 else gbunga(k,g,W/2,800,1.35,t-s1,.01*math.sin(t*2))
@@ -154,7 +154,9 @@ def kenyir(k,t,z,cx,cy,lv):
             c.save(); c.translate(0,2*yw); c.scale(1,-1); c.set_source_surface(ksurf(i),off*.3,0); c.paint_with_alpha(.42); c.restore()
             for j in range(5): p=(t*.10+j*.2)%1; xx=(j*331+i*211)%WW; yy=yw+16+p*170; c.new_path(); c.move_to(xx-90,yy); c.line_to(xx+90,yy); k.st(WH,3,.35*math.sin(math.pi*p))
             c.restore(); c.new_path(); c.move_to(0,yw); c.line_to(WW,yw); k.st('#EFFFF0',4,.45)
-    c.restore(); dirty(k) if 0 else 0; k.sf.flush(); q=cv2.GaussianBlur(cv2.resize(arr(k),(W//4,H//4),interpolation=cv2.INTER_AREA),(0,0),9); q=np.ascontiguousarray(cv2.add(cv2.convertScaleAbs(q,alpha=.90),np.full_like(q,16))); q[...,3]=255; k._q=q; k.fr=surf(q)
+    c.restore()
+    for y0,y1,a0,a1 in((0,760,.46,0),(1230,1920,0,.52)): lg=cairo.LinearGradient(0,y0,0,y1); lg.add_color_stop_rgba(0,.02,.12,.22,a0); lg.add_color_stop_rgba(1 if a0 else .3,.02,.12,.22,a1); c.set_source(lg); c.rectangle(0,y0,W,y1-y0); c.fill()
+    k.sf.flush(); q=cv2.GaussianBlur(cv2.resize(arr(k),(W//4,H//4),interpolation=cv2.INTER_AREA),(0,0),9); q=np.ascontiguousarray(cv2.add(cv2.convertScaleAbs(q,alpha=.90),np.full_like(q,16))); q[...,3]=255; k._q=q; k.fr=surf(q)
 def botrumah(k,x,y,s,t):
     k.lay(x,y+5*math.sin(t*1.3),s,.008*math.sin(t)); k.ell(0,66,300,20,'#083A44',.35); k.rr(-280,20,560,50,24,'#F4F1E8'); k.rr(-280,44,560,26,12,'#C9562B'); k.rr(-230,-80,430,104,14,'#FFF6E2'); [k.rr(-206+i*82,-56,58,50,8,'#2F6E86') for i in range(5)]; k.rr(-256,-102,486,30,12,'#C9562B'); k.rr(-190,-170,330,72,10,'#FFF6E2',.95); [k.rr(-166+i*78,-152,54,36,6,'#2F6E86') for i in range(4)]; k.rr(-212,-190,376,26,10,'#8A3A1E'); k.end()
 def ikan(k,x,y,z,t,col='#E8A53A'):
@@ -163,9 +165,9 @@ def my29(k,g,t,D):
     du=D.w('Dulu')-.1; P=[0,X_(D,'Ini')-.05,D.w('Bila')-.05,D.w('Yang')-.05,X_(D,'Di')-.05,D.w('Kalau')-.05]; b,u=now(P,t); ar=D.w('naik')-.35; lv=1-io(t,du,1.5); lv=max(lv,io(t,P[1]-.1,.5)); lv=min(lv,1-io(t,P[2]-.05,.5)) if b>=2 else lv
     if b>=2: lv=max(1-io(t,P[2]-.05,.6),io(t,ar,2.3))
     z=1.02+.008*t+(.10*e3(t,P[3],1.)*(1-io(t,P[4],1.)) if b>=3 else 0); cx=750+46*math.sin(t*.22); kenyir(k,t,z,cx,1010,lv)
-    if b>=4: botrumah(k,W*.5+(-420+(t-P[4])*74),1330,1.0,t)
+    if b>=4: botrumah(k,W*.5+(-420+(t-P[4])*74),1215,.92,t)
     emit(k,g,1.1,.8)
-    if b==0: (txt(k,W/2,370,'PULAU?',190,WH,'D9',a=cl(t/.2)*(1-cl((t-du)/.2))),headl(k,['PUNCAK BUKIT!'],400,'kaca',130,(0,),t-D.w('puncak')+.15) if t>D.w('puncak')-.15 else 0)
+    if b==0: (headl(k,['INI PULAU?'],400,'kaca',150,(0,),t) if t<du else 0,headl(k,['PUNCAK BUKIT!'],400,'kaca',130,(0,),t-D.w('puncak')+.15) if t>D.w('puncak')-.15 else 0)
     elif b==1: l_pin(k,0,300,0,'Tasik Kenyir','Terengganu',u,.05,[('Terbesar di Malaysia',D.w('paling')-P[1]-.1)],940)
     elif b==2:
         n=D.w('sembilan')-.1; s=spr(t,n,.5)
@@ -181,7 +183,7 @@ def my29(k,g,t,D):
             if q>0: y=270+i*150; k.lay(W/2,y+60,q); k.c.translate(-W/2,-y-60); kaca(k,150,y,780,122,60,min(1,q),dark=.28); k.circ(216,y+61,34,WH); icon(k,'betul',216,y+61,50,'#0E7F5A',14); txt(k,280,y+61,x,60,WH,'D7','lm'); (ikan(k,800,y+61,.62,t) if i==2 else 0); k.end()
     else: headl(k,['PERGI DENGAN','SIAPA?'],480,'kaca',150,(1,),u)
 def cv29(k,g): kenyir(k,1,1.05,750,1010,1); botrumah(k,540,1330,1.1,0); emit(k,g,1.1,.8); headl(k,['SEMUA PULAU INI','DULUNYA','PUNCAK BUKIT!'],560,'kaca',165,(2,))
-def bg29(k,g,t): kenyir(k,t,1.08,750,1010,1); botrumah(k,540,1420,1.0,t); emit(k,g,1.1,.8)
+def bg29(k,g,t): kenyir(k,t,1.08,750,1010,1); botrumah(k,540,1600,1.05,t); emit(k,g,1.1,.8)
 # ---------- light spheres: ten minutes in the car ----------
 def _krt(c): c.new_path(); c.move_to(-400,110); c.curve_to(-420,20,-390,-10,-300,-24); c.curve_to(-230,-130,-180,-190,-60,-196); c.curve_to(90,-200,160,-170,232,-40); c.curve_to(330,-28,400,-10,404,50); c.line_to(400,110); c.close_path()
 def kereta(k,g,x,y,z,t,on=0.,c1='#2E8BFF',c2='#9CD8FF',amp=.1,a=1.,r=150):
@@ -201,12 +203,12 @@ def my30(k,g,t,D):
             L=('bos marah','jalan sesak','kerja tak siap','bil bulan ini')
             for i,l in enumerate(L):
                 q=t-ps-.5-i*.55
-                if q>0: v=cl(q/2.4); xx=W/2+(-1)**i*(120+230*v); yy=700-360*v; pilo(k,xx,yy,l,spr(q,0,.4)*(1-.25*v),'#8C93B0',1-v**2.5,56)
-            if t>D.w('Supaya')-.05: headl(k,['PENAT TINGGAL','DI LUAR'],1190,'orb',110,(1,),t-D.w('Supaya')+.05)
+                if q>0: v=cl(q/2.4); xx=W/2+(-1)**i*(120+230*v); yy=700-360*v; pilo(k,xx,yy,l,spr(q,0,.4)*(1-.25*v),'#8C93B0',(1-v**2.5)*(1-cl((t-D.w('Supaya')+.2)/.2)),56)
+            if t>D.w('Supaya')-.05: headl(k,['PENAT TINGGAL','DI LUAR'],430,'orb',110,(1,),t-D.w('Supaya')+.05)
     elif b==2:
         s=spr(u,0,.55); f=D.w('fikir')-.2; q=D.w('Dia',1)-.05 if D.w('Dia',1)>f else f+.6; k.lay(W/2,760,s); k.rr(-300,-330,600,660,30,'#1A1030',.7); k.end(); orb(k,g,W/2,800,190*s,t,.10+.4*a,K1,K2,1-.4*io(t,f,.5),1,900,.55); emit(k,g); k.lay(W/2,760,s); k.rr(-300,-330,600,660,30); k.st('#FFD9A0',14,.9); k.line([(0,-330),(0,330)],'#FFD9A0',10,.55); k.line([(-300,0),(300,0)],'#FFD9A0',10,.55); k.poly([(-300,-330),(-300,330),(-210,250),(-236,-330)],'#C93A7A',.55); k.poly([(300,-330),(300,330),(210,250),(236,-330)],'#C93A7A',.55); k.rr(-340,330,680,34,12,'#FFD9A0'); k.end(); pilo(k,W/2,1250,'"Dia tak nak balik ke?"',spr(t,q,.45),K1,1,66) if t>q else 0
     elif b==4:
-        s=spr(u,0,.55); x=D.w('bilik')-.2; m=D.w('masa')-.2; k.lay(W/2,790,s); k.rr(-250,-380,500,760,26,'#1A1030',.75); k.end(); orb(k,g,W/2,830,165*s,t,.10+.35*a,K1,K2,1,1,900,.6); emit(k,g); k.lay(W/2,790,s); k.rr(-250,-380,500,760,26); k.st('#9CD8FF',12,.9); k.circ(196,40,18,'#9CD8FF'); k.end(); pilo(k,W/2,360,'bilik air',spr(t,x,.45),'#9CD8FF',1,66) if t>x else 0; [k.circ(W/2+(i*137%380)-190,1130-((t*90+i*113)%560),10+i%3*7,'#CFEFFF',.35) for i in range(12)] if t>x else 0; headl(k,['MASA SENDIRI'],1270,'orb',110,(0,),t-m) if t>m else 0
+        s=spr(u,0,.55); x=D.w('bilik')-.2; m=D.w('masa')-.2; k.lay(W/2,790,s); k.rr(-250,-380,500,760,26,'#1A1030',.75); k.end(); orb(k,g,W/2,830,165*s,t,.10+.35*a,K1,K2,1,1,900,.6); emit(k,g); k.lay(W/2,790,s); k.rr(-250,-380,500,760,26); k.st('#9CD8FF',12,.9); k.circ(196,40,18,'#9CD8FF'); k.end(); pilo(k,W/2,360,'bilik air',spr(t,x,.45),'#9CD8FF',1,66) if x<t<m else 0; [k.circ(W/2+(i*137%380)-190,1130-((t*90+i*113)%560),10+i%3*7,'#CFEFFF',.35) for i in range(12)] if t>x else 0; headl(k,['MASA SENDIRI'],350,'orb',116,(0,),t-m) if t>m else 0
     else:
         x=D.w('Lepas')-.05; q=D.w('Hari')-.1; n=io(t,x,1.2); d=300-130*n; orb(k,g,W/2-d,790,200,t,(.1+.4*a*(t>q)),T1,T2,1,1,800,.55); orb(k,g,W/2+d,790,200,t+5,.12,K1,K2,1,1,800,.55); g.glow(W/2,790,420,'#FFF0D0',.4*n); emit(k,g)
         if t<x: headl(k,['BAGI 10 MINIT'],440,'orb',130,(0,),t-D.w('sepuluh')+.15) if t>D.w('sepuluh')-.15 else 0
