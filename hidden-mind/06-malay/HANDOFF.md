@@ -34,3 +34,9 @@ Render at crf 18, then `source-gaya/finalize.sh in.mp4 out.mp4 "title" msa|eng` 
 - my26-my30 (made Sat 26 Dec evening, for Sun 27): `scripts_f.py`, `hari5.py`. Kenyir landscape = five painted layers with a rising water level (`kenyir`). Voice took about 55 s a clip.
   YouTube (uploaded, private + publishAt Sun): my28 1YkdVQxZGW8 06:00 | my26 bzm0MLY_Wcc 17:00 | my30 67sTZEc0IEg 18:00 | my27 iVXaxrwl93U 19:00 | my29 7PUzgbxV9Ik 20:00
   Buffer Facebook + TikTok Sun: my28 16:00, my26 17:00, my30 18:00, my27 19:00, my29 20:00 (drafts until places come free). TikTok English drafts moved: 41 messages Tue 21:30, suitcase Wed 21:30.
+
+## 27 Dec 2026, 10:55
+- my31 "Kamu Sedang Dibina" (line-art style `garis` in hari6.py; little-girl voice). Voice: Space chiacy/malaysian-tts-1.7b, speaker `idayu` (called through the Hugging Face connector, small free daily quota), then `anak3.py kid()` raises pitch and formants to a child voice; `split31.py` cuts it into sentences.
+- my31 posts: Facebook 27 Dec 11:05, TikTok 12:10, YouTube 22:15 (Buffer).
+- YouTube Buffer posts moved one day: joined-5-ms Mon 28 22:30, 10 Kisah Tue 29 22:45, Nice to Everyone Wed 30 22:55, He Heard a Suitcase Thu 31 23:05.
+- TikTok allows 15 posts in any 24 hours; "$900" is a draft for Wed 30 09:00.
