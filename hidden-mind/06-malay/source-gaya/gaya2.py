@@ -33,12 +33,12 @@ def h_flip(k,g,u,front,back,y=800,at=0,col=('#FF5470','#8A1F5C'),w=920,h=420,sz=
         A,B=CB if f else col; q.c.save(); q.rr(3,3,w-6,h-6,64); q.c.clip(); q.grad(0,0,w,h,A,B); q.rr(0,0,w,h*.4,60,WH,.09); q.c.restore(); q.rr(4,4,w-8,h-8,62); q.st(WH,4,.55 if not f else .2); z=sz if not f else sz+14; ls=q.wrap(tx,z,w-120,'D7'); [txt(q,w/2,h/2+(i-(len(ls)-1)/2)*z*1.2,l,z,WH,'D7') for i,l in enumerate(ls)]
     s=.6+.4*spr(u,-.45,.6); g.glow(W/2,y,700,col[0] if not f else CB[0],.50*(v if not f else .5)); emit(k,g); warp(k,pcache(key,w,h,fn),W/2,y+10*math.sin(u*1.6),s*(1+.10*math.sin(math.pi*v)),.10*math.sin(u*1.1),(an if f else an-math.pi)+.10*math.sin(u*.9),.015*math.sin(u))
 # ===== 4 KACA =====
-def l_pin(k,x,y,w,name,sub,u,at=0,chips=(),W_=900):
+def l_pin(k,x,y,w,name,sub,u,at=0,chips=(),W_=900,sz=96):
     """glass name card for a place"""
     s=spr(u,at,.65)
     if s<=0: return
     h=300; ww=W_*(.25+.75*e5(u,at,.6)); a=cl((u-at)/.18); k.lay(W/2,y+h/2,.9+.1*s); k.c.translate(-W/2,-y-h/2); kaca(k,W/2-ww/2,y,ww,h,70,a,dark=.16); x0=W/2-ww/2
-    if u>at+.12: k.circ(x0+112,y+150,66*spr(u,at+.14,.5),WH,.95); icon(k,'pin',x0+112,y+152,92*spr(u,at+.2,.5),'#0E7F5A',11); ktx(k,x0+212,y+112,name,96,u-at-.2,WH,'D7','lm',stag=.024); ktx(k,x0+214,y+206,sub,54,u-at-.42,'#EAF6FF','D5','lm',stag=.016)
+    if u>at+.12: k.circ(x0+112,y+150,66*spr(u,at+.14,.5),WH,.95); icon(k,'pin',x0+112,y+152,92*spr(u,at+.2,.5),'#0E7F5A',11); ktx(k,x0+212,y+112,name,sz,u-at-.2,WH,'D7','lm',stag=.024); ktx(k,x0+214,y+206,sub,54,u-at-.42,'#EAF6FF','D5','lm',stag=.016)
     k.end()
     for i,(tx,ta) in enumerate(chips):
         q=spr(u,ta,.55)

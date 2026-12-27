@@ -24,7 +24,7 @@ def pen(k,p,u=1,w=7,col=WH,a=1,s=0,j=1.7,sm=1,fill=None):
     k.line(q,col,w,a)
 def ring_(k,x,y,rx,ry=None,u=1,**z): ry=ry or rx; pen(k,[(x+rx*math.cos(i*.3927-1.5),y+ry*math.sin(i*.3927-1.5)) for i in range(17)],u,**z)
 def L2(a,b,t): return a+(b-a)*t
-def girl(k,x,y,s=1.,la=(-62,120),ra=(62,120),ll=(-26,0),rl=(26,0),face=1,mood=0,u=1,rot=0,squat=0,a=1,w=7,look=0,col=WH):
+def girl(k,x,y,s=1.,la=(-62,120),ra=(62,120),ll=(-26,0),rl=(26,0),face=1,mood=0,u=1,rot=0,squat=0,a=1,w=7,look=0,col=WH,pig=1):
     """little girl with two pigtails; feet at (x,y). hands relative to the shoulders, feet relative to the ground point"""
     if u<=0 or a<=0: return
     k.lay(x,y,s,rot); hy=-150+squat; sh=hy-120; hd=sh-78; kw=dict(w=w,a=a,col=col)
@@ -33,7 +33,8 @@ def girl(k,x,y,s=1.,la=(-62,120),ra=(62,120),ll=(-26,0),rl=(26,0),face=1,mood=0,
     pen(k,[(-24,sh),(-58,hy+22),(58,hy+22),(24,sh),(-24,sh)],u,s=9,sm=0,fill='#050608',**kw)
     for sg,(hx,hy_) in ((-1,la),(1,ra)):
         sx=sg*24; d=math.hypot(hx,hy_)+.01; b=sg*max(0,1-d/150)*46+sg*8; mx=sx+hx/2-hy_/d*b*(-1 if hy_<0 else 1)*-1*0+b; pen(k,[(sx,sh+8),(mx,sh+8+hy_/2),(sx+hx,sh+8+hy_)],u,s=sg+12,**kw)
-    for sg in (-1,1): pen(k,[(sg*46,hd-18),(sg*88,hd-34),(sg*104,hd+10),(sg*92,hd+52)],u,s=sg+20,**kw); k.circ(sg*50,hd-20,8,GO,a) if u>=1 else 0
+    if not pig: [pen(k,[(sg*40,hd-44),(sg*68,hd+10),(sg*60,hd+74),(sg*74,hd+104)],u,s=sg+20,**kw) for sg in (-1,1)]
+    for sg in (-1,1) if pig else (): pen(k,[(sg*46,hd-18),(sg*88,hd-34),(sg*104,hd+10),(sg*92,hd+52)],u,s=sg+20,**kw); k.circ(sg*50,hd-20,8,GO,a) if u>=1 else 0
     k.circ(0,hd,58,'#050608',a); ring_(k,0,hd,58,u=u,s=30,**kw); pen(k,[(-50,hd-26),(-18,hd-22),(6,hd-44),(30,hd-24),(51,hd-24)],u,s=31,**kw)
     if u>.8:
         o=face*12+look; bl=(TT[0]%3.1)<.13

@@ -52,7 +52,7 @@ def land(n):
 import os
 def cam(z,cx,cy,Z=1): s=z; return np.float32([[s,0,W/2-cx*s],[0,s,H/2-cy*s]])
 def k_land(k,n,z=1.,cx=750,cy=1050,mb=0,soft=0):
-    a,b=land(n); F=arr(k); M=cam(z,cx,cy); cv2.warpAffine(a,M,(W,H),dst=F,flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT); 
+    k.gl=0; a,b=land(n); F=arr(k); M=cam(z,cx,cy); cv2.warpAffine(a,M,(W,H),dst=F,flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT); 
     if mb: F[:]=cv2.blur(F,(int(mb),1))
     M2=np.float32([[z,0,M[0,2]/4],[0,z,M[1,2]/4]]); q=cv2.warpAffine(b,M2,(W//4,H//4),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
     if soft>0: f=cv2.resize(q,(W,H),interpolation=cv2.INTER_LINEAR); F[:]=cv2.addWeighted(F,1-soft,f,soft,0)
@@ -60,7 +60,7 @@ def k_land(k,n,z=1.,cx=750,cy=1050,mb=0,soft=0):
 def kaca(k,x,y,w,h,r,a=1.,tint=WH,ta=.13,dark=0):
     """frosted glass: the blurred view behind, bright edge, soft shadow"""
     if w<8 or h<8: return
-    shade(k,x,y,w,h,r,36,.30*a,30); c=k.c; c.save(); k.rr(x,y,w,h,r); c.clip(); c.save(); c.translate(-8,-8); c.scale(4.06,4.06); c.set_source_surface(k.fr,0,0); c.paint_with_alpha(a); c.restore()
+    dark=max(dark,getattr(k,'gl',0)); shade(k,x,y,w,h,r,36,.30*a,30); c=k.c; c.save(); k.rr(x,y,w,h,r); c.clip(); c.save(); c.translate(-8,-8); c.scale(4.06,4.06); c.set_source_surface(k.fr,0,0); c.paint_with_alpha(a); c.restore()
     if dark: k.rr(x,y,w,h,r,'#0A1420',dark*a)
     k.rr(x,y,w,h,r,tint,ta*a); lg=cairo.LinearGradient(x,y,x+w*.6,y+h); lg.add_color_stop_rgba(0,1,1,1,.30*a); lg.add_color_stop_rgba(.4,1,1,1,.03*a); lg.add_color_stop_rgba(1,1,1,1,.12*a); c.set_source(lg); c.rectangle(x,y,w,h); c.fill(); c.restore()
     k.rr(x+2,y+2,w-4,h-4,r-2); lg=cairo.LinearGradient(x,y,x+w,y+h); [lg.add_color_stop_rgba(p,1,1,1,v*a) for p,v in((0,.95),(.35,.25),(.7,.18),(1,.8))]; c.set_source(lg); c.set_line_width(3.5); c.stroke()
