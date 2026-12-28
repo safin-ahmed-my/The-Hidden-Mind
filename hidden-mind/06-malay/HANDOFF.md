@@ -54,3 +54,7 @@ Render at crf 18, then `source-gaya/finalize.sh in.mp4 out.mp4 "title" msa|eng` 
 - Facebook Tue: my42 10:30, my41 12:00 scheduled; drafts my43 14:00 (6b3215461ba997d516316cb0), my40 18:15 (6b3215471ba997d516316cb2), my39 19:20 (6b321547292e10551fc14257), my38 20:25 (6b321547c62895d0de56235b).
 - TikTok Tue: my42 10:15, my41 11:50 scheduled; drafts my43 14:05 (6b321548c62895d0de56235e), my40 16:05 (6b3215491ba997d516316cc9), my39 18:15 (6b3215491ba997d516316ce6), my38 20:30 (6b32154a566862e1b5b21f04).
 - YouTube: Zapier gives about 4 uploads per 24 h (429 after that). Upload order from now: my39, clip-1 (video-05), my38, my42, then the rest.
+
+## 28 Dec 2026, 20:00: YouTube through Zapier
+- Confirmed: 4 uploads per 24 h. Up now: my39 t5vG5lJNIMY Mon 21:00, clip-1 SLtp3zG6Caw Tue 08:30, my42 3fEYabuTHgw Tue 12:30, my38 qrgRQBhhQYA Tue 19:30.
+- Not on YouTube yet, best first: my40, my43, my33, my41, my34, my36, clip-2, clip-3, clip-4, clip-5. Next try Tue 29 Dec 20:05.
