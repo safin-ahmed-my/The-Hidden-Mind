@@ -46,3 +46,11 @@ Render at crf 18, then `source-gaya/finalize.sh in.mp4 out.mp4 "title" msa|eng` 
 - TikTok Mon: my35 08:10, my32 10:00, Her last message 11:00, my37 12:00 scheduled; DRAFTS: Come back 13:00 (6b2d0152cf4001168b72bdb3), my36 14:00 (6b30c06108ffecf39ed2c7b5), rain 15:00 (6b2d56aaa2e9933895f7c9cc), 20 missed 17:00 (6b2f58cc6a8dfd2bf7165a25), my33 18:10 (6b30c06237f76de5f0d1a3a7), my34 20:20 (6b30c062b240e18b874df513), Door 21:30 (6b2d01532880381f19519c42).
 - YouTube: my32-my37 not uploaded yet (Zapier 429, laptop Chrome not connected). my31 goes out by Buffer Sun 22:15.
 - The YouTube "Deleted video" titles seen on 27 Dec morning were an API glitch; all titles were normal again at 15:00.
+
+## 28 Dec 2026, 15:55: Tuesday's six Malay videos (my38-my43, hari8.py, scripts_i.py)
+- Views so far: husband-wife feelings win by far on YouTube ("Kenapa Suami Duduk Lama Dalam Kereta" 1,390), then scam warnings; English shorts and TikTok almost nothing. Topics chosen from that.
+- my38 wife tells stories (orb), my39 quiet husband (line art, new man figure `lelaki`), my40 "tak ada apa-apa" (chat), my41 fake child + 997 (neon), my42 one plate (white), my43 one bed two phones (cards).
+- `pratonton.py 24 my38` previews scenes with guessed timings before the voices exist.
+- Facebook Tue: my42 10:30, my41 12:00 scheduled; drafts my43 14:00 (6b3215461ba997d516316cb0), my40 18:15 (6b3215471ba997d516316cb2), my39 19:20 (6b321547292e10551fc14257), my38 20:25 (6b321547c62895d0de56235b).
+- TikTok Tue: my42 10:15, my41 11:50 scheduled; drafts my43 14:05 (6b321548c62895d0de56235e), my40 16:05 (6b3215491ba997d516316cc9), my39 18:15 (6b3215491ba997d516316ce6), my38 20:30 (6b32154a566862e1b5b21f04).
+- YouTube: Zapier gives about 4 uploads per 24 h (429 after that). Upload order from now: my39, clip-1 (video-05), my38, my42, then the rest.
