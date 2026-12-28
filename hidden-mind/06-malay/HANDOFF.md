@@ -58,3 +58,8 @@ Render at crf 18, then `source-gaya/finalize.sh in.mp4 out.mp4 "title" msa|eng` 
 ## 28 Dec 2026, 20:00: YouTube through Zapier
 - Confirmed: 4 uploads per 24 h. Up now: my39 t5vG5lJNIMY Mon 21:00, clip-1 SLtp3zG6Caw Tue 08:30, my42 3fEYabuTHgw Tue 12:30, my38 qrgRQBhhQYA Tue 19:30.
 - Not on YouTube yet, best first: my40, my43, my33, my41, my34, my36, clip-2, clip-3, clip-4, clip-5. Next try Tue 29 Dec 20:05.
+
+## 28 Dec 2026, 22:33: Metricool added for YouTube (brand 9359613, free: 10 YouTube a day, 20 posts a month)
+- Its TikTok is safin2323, NOT this channel: only ever use provider "youtube" there. YouTube is UCNa6n3RLzQCK7zMvT4T8TlQ (right).
+- Scheduled there (do NOT upload again by Zapier): clip-2 Mon 23:40, my40 Tue 10:15, my43 14:00, my41 15:45, my33 17:30, my34 21:15, clip-3 23:50, my36 Wed 10:30, clip-4 Thu 00:05, clip-5 Thu 08:30. 10 of 20 used.
+- Zapier's four places a day from Tue 20:00 are free for Wednesday's new videos.
