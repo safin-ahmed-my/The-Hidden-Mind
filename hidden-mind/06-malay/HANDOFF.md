@@ -67,3 +67,10 @@ Render at crf 18, then `source-gaya/finalize.sh in.mp4 out.mp4 "title" msa|eng` 
 ## 29 Dec 2026, 14:10: Metricool's shared YouTube quota
 - my40 (10:15) and my43 (14:00) failed: "Quota exceeded ... Video Uploads per day" for Metricool's own Google project (shared by all its customers), not our channel. Google resets it at midnight Pacific = 16:00 MYT. So schedule Metricool YouTube posts only from about 16:15 MYT to midnight.
 - New times: Tue my40 16:15, my41 17:20, my33 18:25, my43 20:25, my34 21:15, clip-3 23:50; Wed my36 16:15, clip-5 21:30; Thu clip-4 00:05.
+
+## 29 Dec 2026, 16:25: Wednesday's six Malay videos (my44-my49, hari9.py, scripts_j.py)
+- my44 wife in the bathroom (line art), my45 asleep at the TV (white, new sleeping face "tidur"), my46 saved RM210 (chat), my47 he only hears snacks (spheres), my48 mum pretends to forget (cards), my49 like-a-video job scam (neon). Files in the chat: M19-M24.
+- Metricool works again after 16:00 MYT: my40 went public Tue 16:15 (qi-EIOIVMcE). YouTube Wed through Metricool: my36 16:15, my47 17:45, my44 19:00, my45 20:15, clip-5 21:30.
+- YouTube still to upload through Zapier Tue from about 20:00 (4 places): the long English video, my46 (Wed 10:00), my49 (Wed 12:30), my48 (Wed 15:00). my40, my41, my33, my43, my34 are in Metricool: do not upload again.
+- Facebook Wed: my46 09:45 scheduled; DRAFTS my49 12:30 (6b336c2e2e0f5d2fa066fe93), my48 15:30 (6b336c2e2e0f5d2fa066fe96), my47 18:15 (6b336c2f7ea0379e22291aa4), my44 19:30 (6b336c2f7ea0379e22291aa5), my45 20:30 (6b336c2f2e0f5d2fa066ff50).
+- TikTok Wed: my46 07:50, s11 12:00, s20 14:30 scheduled; DRAFTS my49 13:15 (6b336c30540cfa94439116f9), my48 16:00 (6b336c317cf40506c8890725), s07 17:30 (6b334d1e13c76ae06221f237), my47 18:30 (6b336c317cf40506c88908a8), my44 19:30 (6b336c32540cfa944391185f), my45 20:30 (6b336c3228d8733306f53dc5), suitcase 21:30 (6b2d015419ced2050aaf3c74).
