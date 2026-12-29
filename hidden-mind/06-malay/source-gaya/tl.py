@@ -17,7 +17,8 @@ from scripts_f import S as SFF
 from scripts_g import S as SGG
 from scripts_h import S as SHH
 from scripts_i import S as SII
-SB={**SII,**SHH,**SGG,**SB,**SCC,**SDD,**SEE,**SFF}
+from scripts_j import S as SJJ
+SB={**SJJ,**SII,**SHH,**SGG,**SB,**SCC,**SDD,**SEE,**SFF}
 for v,l in SB.items(): T1[v]=[(f'{v}_{i}',t) for i,t in enumerate(l)]
 from scripts_en import S as SEN
 for v,(x,l) in SEN.items(): T1[v]=[(f"{v}_{i}",t) for i,t in enumerate(l)]
