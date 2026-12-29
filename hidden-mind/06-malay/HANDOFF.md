@@ -63,3 +63,7 @@ Render at crf 18, then `source-gaya/finalize.sh in.mp4 out.mp4 "title" msa|eng` 
 - Its TikTok is safin2323, NOT this channel: only ever use provider "youtube" there. YouTube is UCNa6n3RLzQCK7zMvT4T8TlQ (right).
 - Scheduled there (do NOT upload again by Zapier): clip-2 Mon 23:40, my40 Tue 10:15, my43 14:00, my41 15:45, my33 17:30, my34 21:15, clip-3 23:50, my36 Wed 10:30, clip-4 Thu 00:05, clip-5 Thu 08:30. 10 of 20 used.
 - Zapier's four places a day from Tue 20:00 are free for Wednesday's new videos.
+
+## 29 Dec 2026, 14:10: Metricool's shared YouTube quota
+- my40 (10:15) and my43 (14:00) failed: "Quota exceeded ... Video Uploads per day" for Metricool's own Google project (shared by all its customers), not our channel. Google resets it at midnight Pacific = 16:00 MYT. So schedule Metricool YouTube posts only from about 16:15 MYT to midnight.
+- New times: Tue my40 16:15, my41 17:20, my33 18:25, my43 20:25, my34 21:15, clip-3 23:50; Wed my36 16:15, clip-5 21:30; Thu clip-4 00:05.
