@@ -74,3 +74,9 @@ Render at crf 18, then `source-gaya/finalize.sh in.mp4 out.mp4 "title" msa|eng` 
 - YouTube still to upload through Zapier Tue from about 20:00 (4 places): the long English video, my46 (Wed 10:00), my49 (Wed 12:30), my48 (Wed 15:00). my40, my41, my33, my43, my34 are in Metricool: do not upload again.
 - Facebook Wed: my46 09:45 scheduled; DRAFTS my49 12:30 (6b336c2e2e0f5d2fa066fe93), my48 15:30 (6b336c2e2e0f5d2fa066fe96), my47 18:15 (6b336c2f7ea0379e22291aa4), my44 19:30 (6b336c2f7ea0379e22291aa5), my45 20:30 (6b336c2f2e0f5d2fa066ff50).
 - TikTok Wed: my46 07:50, s11 12:00, s20 14:30 scheduled; DRAFTS my49 13:15 (6b336c30540cfa94439116f9), my48 16:00 (6b336c317cf40506c8890725), s07 17:30 (6b334d1e13c76ae06221f237), my47 18:30 (6b336c317cf40506c88908a8), my44 19:30 (6b336c32540cfa944391185f), my45 20:30 (6b336c3228d8733306f53dc5), suitcase 21:30 (6b2d015419ced2050aaf3c74).
+
+## 29 Dec 2026, 23:00
+- Buffer refused YouTube from now on: "Automatic publishing to YouTube is not available on the Free plan right now". "10 Kisah" did not go out at 22:45. The three YouTube posts in Buffer are drafts now: do NOT publish them, they are in Metricool: 10 Kisah Wed 30 Dec 22:45 (with thumbnail), He Heard a Suitcase Fri 1 Jan 17:00, Nice to Everyone Sat 2 Jan 17:00.
+- YouTube routes left: Metricool (16:15 to midnight, 20 posts a month) and Zapier (4 per 24 h).
+- Zapier 29 Dec, all 4 used at 19:43: long video BJ2AejA8nVo Wed 08:30, my46 P4B1RjGCnvs 10:00, my49 Tm9RPyCf_V4 12:30, my48 XFSmTFqpz1E 15:00.
+- Buffer Facebook/TikTok still drafts: my45 TikTok Wed 20:30, suitcase TikTok 21:30, and the clips of video-06.
